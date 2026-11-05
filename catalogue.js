@@ -69,29 +69,23 @@
           {
             id: 'crown-boneless',
             name: 'Boneless Turkey Crown',
-            sizeAfterOption: true,
-            sizeLabel: 'Then tell us the size',
             custom: { min: 1, max: 6 },
             people: { min: 1, max: 20 },
-            optionsLabel: 'Choose your stuffing',
+            optionsLabel: 'How would you like to size it?',
             options: [
-              { id: 'stuffing', label: 'With stuffing' },
-              { id: 'sausage',  label: 'With sausage meat' },
-              { id: 'none',     label: 'No stuffing' }
+              { id: 'custom', custom: true, label: 'Choose my own weight', serves: 'Tell us the size in kg' },
+              { id: 'people', people: true, label: 'Not sure of the weight?', serves: 'Tell us how many you\u2019re feeding' }
             ]
           },
           {
             id: 'crown-bacon',
             name: 'Boneless Turkey Crown Wrapped in Bacon',
-            sizeAfterOption: true,
-            sizeLabel: 'Then tell us the size',
             custom: { min: 1, max: 6 },
             people: { min: 1, max: 20 },
-            optionsLabel: 'Choose your stuffing',
+            optionsLabel: 'How would you like to size it?',
             options: [
-              { id: 'stuffing', label: 'With stuffing' },
-              { id: 'sausage',  label: 'With sausage meat' },
-              { id: 'none',     label: 'No stuffing' }
+              { id: 'custom', custom: true, label: 'Choose my own weight', serves: 'Tell us the size in kg' },
+              { id: 'people', people: true, label: 'Not sure of the weight?', serves: 'Tell us how many you\u2019re feeding' }
             ]
           },
           {
