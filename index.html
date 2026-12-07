@@ -81,16 +81,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,10,10,0.
 /* Visible keyboard focus across all interactive elements */
 a:focus-visible,button:focus-visible,.product-card:focus-visible,.gallery-item:focus-visible{
   outline:2px solid var(--gold);outline-offset:3px;}
-/* Sticky mobile call bar */
-.sticky-call{display:none;}
-@media(max-width:900px){
-  .sticky-call{display:flex;align-items:center;justify-content:center;gap:10px;
-    position:fixed;left:0;right:0;bottom:0;z-index:1001;background:var(--gold);color:var(--black);
-    text-decoration:none;font-family:'Bebas Neue',sans-serif;font-size:1.35rem;letter-spacing:2px;
-    padding-top:14px;padding-bottom:14px;box-shadow:0 -4px 20px rgba(0,0,0,0.5);}
-  .sticky-call svg{width:18px;height:18px;}
-  body{padding-bottom:52px;}
-}
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none;}
 .hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:all 0.3s;}
 .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
@@ -338,10 +328,6 @@ footer{background:#080808;padding:60px 40px 30px;border-top:1px solid rgba(201,1
 </style>
 </head>
 <body>
-<a href="tel:01902965477" class="sticky-call" aria-label="Call Hipkiss on 01902 965477">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-  Call the Counter · 01902 965477
-</a>
 <nav>
   <a href="#" class="nav-logo">HIPKISS</a>
   <ul class="nav-links">
@@ -404,7 +390,7 @@ footer{background:#080808;padding:60px 40px 30px;border-top:1px solid rgba(201,1
     </div>
 
     <div class="xmas-body">
-      <span class="section-label">&#127876; Christmas at Hipkiss &nbsp;&middot;&nbsp; Pre-Orders Open</span>
+      <span class="section-label">&#127876; Christmas at Hipkiss<br>Pre-Orders Open</span>
       <h2 class="section-title" style="margin-bottom:8px;">Order Your<br>Christmas Meat</h2>
       <div class="gold-line" style="margin:20px 0 28px;"></div>
 
