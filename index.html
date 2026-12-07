@@ -81,6 +81,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,10,10,0.
 /* Visible keyboard focus across all interactive elements */
 a:focus-visible,button:focus-visible,.product-card:focus-visible,.gallery-item:focus-visible{
   outline:2px solid var(--gold);outline-offset:3px;}
+.section-label.xmas-label{display:flex;align-items:center;gap:12px;}
+.xmas-label-tree{font-size:1.6rem;letter-spacing:0;line-height:1;}
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none;}
 .hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:all 0.3s;}
 .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
@@ -390,7 +392,7 @@ footer{background:#080808;padding:60px 40px 30px;border-top:1px solid rgba(201,1
     </div>
 
     <div class="xmas-body">
-      <span class="section-label">&#127876; Christmas at Hipkiss<br>Pre-Orders Open</span>
+      <span class="section-label xmas-label"><span class="xmas-label-tree" aria-hidden="true">&#127876;</span><span>Christmas at Hipkiss<br>Pre-Orders Open</span></span>
       <h2 class="section-title" style="margin-bottom:8px;">Order Your<br>Christmas Meat</h2>
       <div class="gold-line" style="margin:20px 0 28px;"></div>
 
