@@ -42,8 +42,8 @@
     sizeHelp: 'Still not sure? Give us a ring on 01902 965477 and we\u2019ll talk it through.',
 
     /* CONFIRM WITH RICHARD before go-live. Orders stop at 23:59 on this date. */
-    ordersCloseISO: '2026-12-07',
-    ordersCloseLabel: 'Monday 7 December',
+    ordersCloseISO: '2026-12-14',
+    ordersCloseLabel: 'Monday 14 December',
 
     collectionDates: [
       { id: 'dec21', label: 'Monday 21 December',    hours: '8am – 5pm' },
@@ -54,6 +54,7 @@
 
     /* Shown as notices at the top of the order builder. */
     inStoreOnly: [
+      { name: 'Whole Turkeys',   text: 'Please order all whole turkeys in store.' },
       { name: 'Game',            text: 'Please order all game meats in store.' },
       { name: 'Delicatessen',    text: 'Please order all delicatessen produce in store.' },
       { name: 'Anything Else',   text: 'Anything else you would like ordering, please pop in store.' }
@@ -64,7 +65,7 @@
       {
         id: 'turkey',
         name: 'Turkey',
-        blurb: 'Crowns and whole birds, prepared in store.',
+        blurb: 'Boneless crowns, prepared in store. Whole turkeys are ordered in store.',
         items: [
           {
             id: 'crown-boneless',
@@ -86,32 +87,6 @@
             options: [
               { id: 'custom', custom: true, label: 'Choose my own weight', serves: 'Tell us the size in kg' },
               { id: 'people', people: true, label: 'Not sure of the weight?', serves: 'Tell us how many you\u2019re feeding' }
-            ]
-          },
-          {
-            id: 'turkey-whole',
-            name: 'Whole Turkey',
-            optionsLabel: 'Choose a weight',
-            options: [
-              { id: '4-5',   label: '4–5kg' },
-              { id: '5-6',   label: '5–6kg' },
-              { id: '6-7',   label: '6–7kg' },
-              { id: '7-8',   label: '7–8kg' },
-              { id: '8-9',   label: '8–9kg' },
-              { id: '9-10',  label: '9–10kg' },
-              { id: '10-11', label: '10–11kg' }
-            ]
-          },
-          {
-            id: 'turkey-bronze',
-            name: 'Bronze Free Range Whole Turkey',
-            optionsLabel: 'Choose a weight',
-            options: [
-              { id: '4-5', label: '4–5kg' },
-              { id: '5-6', label: '5–6kg' },
-              { id: '6-7', label: '6–7kg' },
-              { id: '7-8', label: '7–8kg' },
-              { id: '8-9', label: '8–9kg' }
             ]
           }
         ]
